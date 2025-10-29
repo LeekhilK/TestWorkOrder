@@ -1,0 +1,26 @@
+Name: AssetEventTypes
+Type: FolderType
+Children:
+- Name: 'AE1 - TestEvent'
+  Type: AssetEventType
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 294835
+  - Name: strEventName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "TestEvent"
+  - Name: strUniqueKey
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "AE1"
+  - Name: strEventCode
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "AE1"
+  - Name: strEventDescription
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Test Event for Robort1"

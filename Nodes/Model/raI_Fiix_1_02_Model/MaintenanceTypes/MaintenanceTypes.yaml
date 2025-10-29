@@ -1,0 +1,233 @@
+Name: MaintenanceTypes
+Type: FolderType
+Children:
+- Name: Inspection
+  Type: MaintenanceType
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 844200
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Inspection"
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "e8ef5d79-c9ae-4baa-b8dd-9f3db6e0b3b2"
+  - Name: strColor
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "638582"
+  - Name: intSysCode
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 8
+- Name: Meter reading
+  Type: MaintenanceType
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 844201
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Meter reading"
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "0c2ba166-1748-48c0-80bc-2858384cd2dc"
+  - Name: strColor
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "7F7F7F"
+  - Name: intSysCode
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 9
+- Name: Other
+  Type: MaintenanceType
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 844202
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Other"
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "6d0d394c-0b43-4d33-9283-471f99450110"
+  - Name: strColor
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "d36e87"
+  - Name: intSysCode
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 10
+- Name: Safety
+  Type: MaintenanceType
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 844196
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Safety"
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "fc73cf61-1d5e-4e24-83b9-b9820b73f40b"
+  - Name: strColor
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "FF9900"
+  - Name: intSysCode
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 4
+- Name: Upgrade
+  Type: MaintenanceType
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 844197
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Upgrade"
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "7a7150a6-4973-4a8f-b7ee-71c78b2fb8a6"
+  - Name: strColor
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "6fae9c"
+  - Name: intSysCode
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 5
+- Name: Electrical
+  Type: MaintenanceType
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 844198
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Electrical"
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "10ea25af-baec-4cee-80b6-5ada7ad88701"
+  - Name: strColor
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "d2ca4e"
+  - Name: intSysCode
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 6
+- Name: Project
+  Type: MaintenanceType
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 844199
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Project"
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "db832c18-14ff-4ae6-a070-e8f568567cd6"
+  - Name: strColor
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "967855"
+  - Name: intSysCode
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 7
+- Name: Preventive
+  Type: MaintenanceType
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 844193
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Preventive"
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "c538088a-56a2-4ed0-a6e4-44bcb5cc4e92"
+  - Name: strColor
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "2d61ae"
+  - Name: intSysCode
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1
+- Name: Damage
+  Type: MaintenanceType
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 844194
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Damage"
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "3d7819cc-355f-46dc-8eaf-12c2dffccdb6"
+  - Name: strColor
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "cc4140"
+  - Name: intSysCode
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 2
+- Name: Corrective
+  Type: MaintenanceType
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 844195
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Corrective"
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "8e415686-a28e-41eb-9339-8376b45a499a"
+  - Name: strColor
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "74bc50"
+  - Name: intSysCode
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 3

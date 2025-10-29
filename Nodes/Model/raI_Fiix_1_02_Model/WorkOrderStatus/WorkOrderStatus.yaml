@@ -1,0 +1,187 @@
+Name: WorkOrderStatus
+Type: FolderType
+Children:
+- Name: 'Closed, Incomplete'
+  Type: WOStatus
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 691034
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Closed, Incomplete"
+  - Name: intControlID
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 102
+  - Name: intSysCode
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 9
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "df8f9263-bb11-429c-8401-729f67f90b0e"
+- Name: Work In Progress
+  Type: WOStatus
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 691032
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Work In Progress"
+  - Name: intControlID
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 101
+  - Name: intSysCode
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 5
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "11b1108e-e17f-438d-8930-4516a0af6f88"
+- Name: 'Closed, Completed'
+  Type: WOStatus
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 691033
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Closed, Completed"
+  - Name: intControlID
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 102
+  - Name: intSysCode
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 7
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "7ea40960-6386-4ba8-854d-d447065b9c1b"
+- Name: Requested
+  Type: WOStatus
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 691027
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Requested"
+  - Name: intControlID
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 100
+  - Name: intSysCode
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 2
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "1fb98965-13ea-4be0-ae3e-3189341142a2"
+- Name: Assigned
+  Type: WOStatus
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 691030
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Assigned"
+  - Name: intControlID
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 101
+  - Name: intSysCode
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 3
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "6683e847-d77a-400d-8f14-0f14757426cf"
+- Name: Open
+  Type: WOStatus
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 691031
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Open"
+  - Name: intControlID
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 101
+  - Name: intSysCode
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 4
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "d9ea9fd4-90a5-47f1-a149-42b1ada873fb"
+- Name: On Hold
+  Type: WOStatus
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 691028
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "On Hold"
+  - Name: intControlID
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 100
+  - Name: intSysCode
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 6
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "cbcb7d07-7036-4332-a659-606c0e862f86"
+- Name: Draft
+  Type: WOStatus
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 691029
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Draft"
+  - Name: intControlID
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 103
+  - Name: intSysCode
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 8
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "0ff5ab36-a0f2-4e55-bdda-607645478355"

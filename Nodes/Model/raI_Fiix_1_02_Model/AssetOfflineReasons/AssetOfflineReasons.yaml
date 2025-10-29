@@ -1,0 +1,98 @@
+Name: AssetOfflineReasons
+Type: FolderType
+Children:
+- Name: Broken
+  Type: AssetOfflineReason
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 547817
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Broken"
+  - Name: dtUpdated
+    Type: BaseDataVariableType
+    DataType: DateTime
+    Value: "2025-05-19T11:07:12.6210000"
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "a91d9e73-5cf1-455d-b651-8ac0ab48d68c"
+- Name: In storage
+  Type: AssetOfflineReason
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 547818
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "In storage"
+  - Name: dtUpdated
+    Type: BaseDataVariableType
+    DataType: DateTime
+    Value: "2025-05-19T11:07:12.6260000"
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "4bca49af-fb3b-4448-88d4-f9645933b495"
+- Name: Idle
+  Type: AssetOfflineReason
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 547819
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Idle"
+  - Name: dtUpdated
+    Type: BaseDataVariableType
+    DataType: DateTime
+    Value: "2025-05-19T11:07:12.6290000"
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "bf420033-be5f-4b08-8e60-e1e5e3a53b9f"
+- Name: Retired
+  Type: AssetOfflineReason
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 547820
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Retired"
+  - Name: dtUpdated
+    Type: BaseDataVariableType
+    DataType: DateTime
+    Value: "2025-05-19T11:07:12.6320000"
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "f8897df4-8b0a-4e49-97c0-2d178f5c96be"
+- Name: Under repair
+  Type: AssetOfflineReason
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 547821
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Under repair"
+  - Name: dtUpdated
+    Type: BaseDataVariableType
+    DataType: DateTime
+    Value: "2025-05-19T11:07:12.6350000"
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "c613619e-1cd9-463f-b2d9-2fc63469e560"

@@ -1,0 +1,118 @@
+Name: Priorities
+Type: FolderType
+Children:
+- Name: Lowest
+  Type: Priority
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 459126
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Lowest"
+  - Name: intOrder
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 5
+  - Name: intSysCode
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 5
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "0b1c5b2c-15f2-4793-9107-d004ceb410e8"
+- Name: Low
+  Type: Priority
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 459125
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Low"
+  - Name: intOrder
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 4
+  - Name: intSysCode
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 4
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "fcdf9496-28a9-4400-aace-6457886d3313"
+- Name: Medium
+  Type: Priority
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 459124
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Medium"
+  - Name: intOrder
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 3
+  - Name: intSysCode
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 3
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "570dea40-b9fe-4bd1-8f66-9c074a93dc15"
+- Name: High
+  Type: Priority
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 459123
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "High"
+  - Name: intOrder
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 2
+  - Name: intSysCode
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 2
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "36eceb8a-9d3d-4105-a42a-85a0d14444e9"
+- Name: Highest
+  Type: Priority
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 459122
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Highest"
+  - Name: intOrder
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1
+  - Name: intSysCode
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "631b9aeb-b072-4dcd-b60b-22f30701215c"

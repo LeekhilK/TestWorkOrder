@@ -1,0 +1,424 @@
+Name: Assets
+Type: FolderType
+Children:
+- Name: Site_Robot Test
+  Type: Asset
+  Children:
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Robot Test"
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 71764864
+  - Name: strCode
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "A36"
+  - Name: strAddressParsed
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Robot, Afghanistan"
+  - Name: strTimezone
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "America/Toronto"
+  - Name: intCategoryID
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1327709
+  - Name: intSuperCategorySysCode
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1
+  - Name: intSiteID
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 71764864
+  - Name: intAssetLocationID
+    Type: BaseDataVariableType
+    DataType: Int32
+  - Class: Reference
+    Target: g=2b734a967c4cb8ef2213f95be5d1c239
+    Direction: Forward
+  - Name: strDescription
+    Type: BaseDataVariableType
+    DataType: String
+  - Name: strMake
+    Type: BaseDataVariableType
+    DataType: String
+  - Name: strModel
+    Type: BaseDataVariableType
+    DataType: String
+  - Name: strInventoryCode
+    Type: BaseDataVariableType
+    DataType: String
+  - Name: strBinNumber
+    Type: BaseDataVariableType
+    DataType: String
+  - Name: strSerialNumber
+    Type: BaseDataVariableType
+    DataType: String
+  - Name: strRow
+    Type: BaseDataVariableType
+    DataType: String
+  - Name: bolIsOnline
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Value: true
+  - Name: dtUpdated
+    Type: BaseDataVariableType
+    DataType: DateTime
+    Value: "2025-09-17T09:10:59.7050000"
+  - Class: Reference
+    Target: g=0bb7c90a95dc6d72de5bfb91d838d588
+    Direction: Forward
+  - Class: Reference
+    Target: g=6d74fe165e5494d358f974e64c87f5ad
+    Direction: Forward
+  - Name: Sts_LastActionResult
+    Type: BaseDataVariableType
+    DataType: String
+  - Class: Reference
+    Target: g=3eb29fd9b3f1a1d102d166906ec79bca
+    Direction: Forward
+  - Name: Sts_LastActionDatetime
+    Type: BaseDataVariableType
+    DataType: DateTime
+  - Class: Reference
+    Target: g=00c21d2d1cf63186e06e7219d2bd3394
+    Direction: Forward
+  - Class: Reference
+    Target: g=2534643f0649050e877641d48c1f51c3
+    Direction: Forward
+  - Name: strAisle
+    Type: BaseDataVariableType
+    DataType: String
+  - Class: Reference
+    Target: g=5fd5248533a0e81561eb394de783457f
+    Direction: Forward
+  - Class: Reference
+    Target: g=d97890abc93dc091be3629f23a7dbcb2
+    Direction: Forward
+  - Name: AssetDesignTimeLogic
+    Type: NetLogic
+    Children:
+    - Name: BehaviourStartPriority
+      Type: BehaviourStartPriorityVariableType
+      DataType: Byte
+      Value: 180
+    - Class: Reference
+      Target: g=93388741adac4b1d98b5ae9e265cf88a
+      Direction: Forward
+  - Class: Reference
+    Target: g=1b88be90593376d77745151b91ffe4c7
+    Direction: Forward
+  - Name: Sts_OpenWorkOrderCount
+    Type: BaseDataVariableType
+    DataType: Int32
+  - Class: Reference
+    Target: g=7d3ec7c5078e3372fc496639dbdc933b
+    Direction: Forward
+  - Name: intAssetParentID
+    Type: BaseDataVariableType
+    DataType: Int32
+  - Name: bolIsSite
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Value: true
+  - Name: bolIsRegion
+    Type: BaseDataVariableType
+    DataType: Boolean
+  - Name: Robot Palletizer
+    Type: Asset
+    Children:
+    - Name: strName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "Robot Palletizer"
+    - Name: id
+      Type: BaseDataVariableType
+      DataType: Int32
+      Value: 71764868
+    - Name: strCode
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "A38"
+    - Name: strAddressParsed
+      Type: BaseDataVariableType
+      DataType: String
+    - Name: strTimezone
+      Type: BaseDataVariableType
+      DataType: String
+    - Name: intCategoryID
+      Type: BaseDataVariableType
+      DataType: Int32
+      Value: 1327709
+    - Name: intSuperCategorySysCode
+      Type: BaseDataVariableType
+      DataType: Int32
+      Value: 1
+    - Name: intSiteID
+      Type: BaseDataVariableType
+      DataType: Int32
+      Value: 71764864
+    - Name: intAssetLocationID
+      Type: BaseDataVariableType
+      DataType: Int32
+      Value: 71764864
+    - Class: Reference
+      Target: g=2b734a967c4cb8ef2213f95be5d1c239
+      Direction: Forward
+    - Name: strDescription
+      Type: BaseDataVariableType
+      DataType: String
+    - Name: strMake
+      Type: BaseDataVariableType
+      DataType: String
+    - Name: strModel
+      Type: BaseDataVariableType
+      DataType: String
+    - Name: strInventoryCode
+      Type: BaseDataVariableType
+      DataType: String
+    - Name: strBinNumber
+      Type: BaseDataVariableType
+      DataType: String
+    - Name: strSerialNumber
+      Type: BaseDataVariableType
+      DataType: String
+    - Name: strRow
+      Type: BaseDataVariableType
+      DataType: String
+    - Name: bolIsOnline
+      Type: BaseDataVariableType
+      DataType: Boolean
+      Value: true
+    - Name: dtUpdated
+      Type: BaseDataVariableType
+      DataType: DateTime
+      Value: "2025-09-17T14:28:21.6040000"
+    - Class: Reference
+      Target: g=0bb7c90a95dc6d72de5bfb91d838d588
+      Direction: Forward
+    - Class: Reference
+      Target: g=6d74fe165e5494d358f974e64c87f5ad
+      Direction: Forward
+    - Name: Sts_LastActionResult
+      Type: BaseDataVariableType
+      DataType: String
+    - Class: Reference
+      Target: g=3eb29fd9b3f1a1d102d166906ec79bca
+      Direction: Forward
+    - Name: Sts_LastActionDatetime
+      Type: BaseDataVariableType
+      DataType: DateTime
+    - Class: Reference
+      Target: g=00c21d2d1cf63186e06e7219d2bd3394
+      Direction: Forward
+    - Class: Reference
+      Target: g=2534643f0649050e877641d48c1f51c3
+      Direction: Forward
+    - Name: strAisle
+      Type: BaseDataVariableType
+      DataType: String
+    - Class: Reference
+      Target: g=5fd5248533a0e81561eb394de783457f
+      Direction: Forward
+    - Class: Reference
+      Target: g=d97890abc93dc091be3629f23a7dbcb2
+      Direction: Forward
+    - Name: AssetDesignTimeLogic
+      Type: NetLogic
+      Children:
+      - Name: BehaviourStartPriority
+        Type: BehaviourStartPriorityVariableType
+        DataType: Byte
+        Value: 180
+      - Class: Reference
+        Target: g=93388741adac4b1d98b5ae9e265cf88a
+        Direction: Forward
+    - Class: Reference
+      Target: g=1b88be90593376d77745151b91ffe4c7
+      Direction: Forward
+    - Name: Sts_OpenWorkOrderCount
+      Type: BaseDataVariableType
+      DataType: Int32
+    - Class: Reference
+      Target: g=7d3ec7c5078e3372fc496639dbdc933b
+      Direction: Forward
+    - Name: intAssetParentID
+      Type: BaseDataVariableType
+      DataType: Int32
+      Value: 71764864
+    - Name: bolIsSite
+      Type: BaseDataVariableType
+      DataType: Boolean
+    - Name: bolIsRegion
+      Type: BaseDataVariableType
+      DataType: Boolean
+    - Name: Robot 1
+      Id: g=e0572c5f4b3d4aeda2925f25303badb8
+      Type: Asset
+      Children:
+      - Name: strName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "Robot 1"
+      - Name: id
+        Type: BaseDataVariableType
+        DataType: Int32
+        Value: 71764872
+      - Name: strCode
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "A40"
+      - Name: strAddressParsed
+        Type: BaseDataVariableType
+        DataType: String
+      - Name: strTimezone
+        Type: BaseDataVariableType
+        DataType: String
+      - Name: intCategoryID
+        Type: BaseDataVariableType
+        DataType: Int32
+        Value: 1327710
+      - Name: intSuperCategorySysCode
+        Type: BaseDataVariableType
+        DataType: Int32
+        Value: 2
+      - Name: intSiteID
+        Type: BaseDataVariableType
+        DataType: Int32
+        Value: 71764864
+      - Name: intAssetLocationID
+        Type: BaseDataVariableType
+        DataType: Int32
+        Value: 71764868
+      - Class: Reference
+        Target: g=2b734a967c4cb8ef2213f95be5d1c239
+        Direction: Forward
+      - Name: strDescription
+        Type: BaseDataVariableType
+        DataType: String
+      - Name: strMake
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "Fanuc"
+      - Name: strModel
+        Type: BaseDataVariableType
+        DataType: String
+      - Name: strInventoryCode
+        Type: BaseDataVariableType
+        DataType: String
+      - Name: strBinNumber
+        Type: BaseDataVariableType
+        DataType: String
+      - Name: strSerialNumber
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "ABCD"
+      - Name: strRow
+        Type: BaseDataVariableType
+        DataType: String
+      - Name: bolIsOnline
+        Type: BaseDataVariableType
+        DataType: Boolean
+        Value: true
+      - Name: dtUpdated
+        Type: BaseDataVariableType
+        DataType: DateTime
+        Value: "2025-09-18T13:05:01.1040000"
+      - Class: Reference
+        Target: g=0bb7c90a95dc6d72de5bfb91d838d588
+        Direction: Forward
+      - Class: Reference
+        Target: g=6d74fe165e5494d358f974e64c87f5ad
+        Direction: Forward
+      - Name: Sts_LastActionResult
+        Type: BaseDataVariableType
+        DataType: String
+      - Class: Reference
+        Target: g=3eb29fd9b3f1a1d102d166906ec79bca
+        Direction: Forward
+      - Name: Sts_LastActionDatetime
+        Type: BaseDataVariableType
+        DataType: DateTime
+      - Class: Reference
+        Target: g=00c21d2d1cf63186e06e7219d2bd3394
+        Direction: Forward
+      - Class: Reference
+        Target: g=2534643f0649050e877641d48c1f51c3
+        Direction: Forward
+      - Name: strAisle
+        Type: BaseDataVariableType
+        DataType: String
+      - Class: Reference
+        Target: g=5fd5248533a0e81561eb394de783457f
+        Direction: Forward
+      - Class: Reference
+        Target: g=d97890abc93dc091be3629f23a7dbcb2
+        Direction: Forward
+      - Name: AssetDesignTimeLogic
+        Type: NetLogic
+        Children:
+        - Name: BehaviourStartPriority
+          Type: BehaviourStartPriorityVariableType
+          DataType: Byte
+          Value: 180
+        - Class: Reference
+          Target: g=93388741adac4b1d98b5ae9e265cf88a
+          Direction: Forward
+      - Class: Reference
+        Target: g=1b88be90593376d77745151b91ffe4c7
+        Direction: Forward
+      - Name: Sts_OpenWorkOrderCount
+        Type: BaseDataVariableType
+        DataType: Int32
+        Value: 2
+      - Class: Reference
+        Target: g=7d3ec7c5078e3372fc496639dbdc933b
+        Direction: Forward
+      - Name: intAssetParentID
+        Type: BaseDataVariableType
+        DataType: Int32
+        Value: 71764868
+      - Name: bolIsSite
+        Type: BaseDataVariableType
+        DataType: Boolean
+      - Name: bolIsRegion
+        Type: BaseDataVariableType
+        DataType: Boolean
+      - Name: Robot 1
+        Type: AnalogItemType
+        DataType: Float
+        Children:
+        - Name: EURange
+          Type: RangeType
+          DataType: Range
+          Children:
+          - Name: Low
+            Type: BaseDataVariableType
+            DataType: Double
+          - Name: High
+            Type: BaseDataVariableType
+            DataType: Double
+        - Name: EngineeringUnits
+          Type: EUInformationType
+          DataType: EUInformation
+          Children:
+          - Name: UnitId
+            Type: BaseDataVariableType
+            DataType: Int32
+            Value: 908670
+          - Name: DisplayName
+            Type: BaseDataVariableType
+            DataType: LocalizedText
+          - Name: Description
+            Type: BaseDataVariableType
+            DataType: LocalizedText
+          - Name: NamespaceIndex
+            Type: BaseDataVariableType
+            DataType: NamespaceIndex
+            Value: 7

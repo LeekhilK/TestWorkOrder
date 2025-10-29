@@ -1,0 +1,41 @@
+Name: AssetOnlineReasons
+Type: FolderType
+Children:
+- Name: In production
+  Type: AssetOfflineReason
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 316062
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "In production"
+  - Name: dtUpdated
+    Type: BaseDataVariableType
+    DataType: DateTime
+    Value: "2025-05-19T11:07:12.6380000"
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "bc5e19e5-da8e-4333-a5b5-adb2a0d9a46b"
+- Name: On standby
+  Type: AssetOfflineReason
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 316063
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "On standby"
+  - Name: dtUpdated
+    Type: BaseDataVariableType
+    DataType: DateTime
+    Value: "2025-05-19T11:07:12.6440000"
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "a91b98f2-9519-40b2-a6bb-84c859e90539"

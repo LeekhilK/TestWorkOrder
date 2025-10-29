@@ -1,0 +1,68 @@
+Name: OPCUAClient1
+Id: g=22913a89268e00cad7e6850e5c7caf15
+Type: OPCUAClient
+Children:
+- Name: ServerEndpointURL
+  Type: BaseDataVariableType
+  DataType: String
+  Value: "opc.tcp://127.0.0.1:49320"
+- Name: MinimumMessageSecurityMode
+  Type: BaseDataVariableType
+  DataType: MessageSecurityModeEnum
+- Name: MinimumSecurityPolicy
+  Type: BaseDataVariableType
+  DataType: SecurityPolicyEnum
+- Name: UserIdentityType
+  Type: BaseDataVariableType
+  DataType: UserIdentityTypeEnum
+- Name: ConnectionStatus
+  Type: BaseDataVariableType
+  DataType: ConnectionStatusEnum
+  AccessLevel: Read
+- Name: ServerUri
+  Type: BaseDataVariableType
+  DataType: String
+  AccessLevel: Read
+- Name: Events
+  Type: BaseDataVariableType
+  DataType: EventsEnum
+  Value: 1
+- Name: RuntimeConfigurations
+  Type: BaseObjectType
+- Class: Reference
+  Target: ns=21;i=8
+  Direction: Forward
+- Class: Reference
+  Target: ns=21;i=9
+  Direction: Forward
+- Class: Reference
+  Target: ns=21;i=54
+  Direction: Forward
+- Class: Reference
+  Target: ns=21;i=57
+  Direction: Forward
+- Class: Reference
+  Target: ns=21;i=91
+  Direction: Forward
+- Class: Reference
+  Target: ns=21;i=60
+  Direction: Forward
+- Class: Reference
+  Target: ns=21;i=63
+  Direction: Forward
+- Class: Reference
+  Target: ns=21;i=83
+  Direction: Forward
+- Class: Reference
+  Target: ns=21;i=75
+  Direction: Forward
+- Name: Objects
+  Type: BaseObjectType
+  Children:
+  - Name: ns=23;Simulation Examples
+    Id: ns=23;s=Simulation Examples
+    Type: FolderType
+    DisplayName: {"LocaleId":"en","Text":"Simulation Examples"}
+    Description: {"LocaleId":"en","Text":""}
+    Children:
+    - File: Functions/Functions.yaml

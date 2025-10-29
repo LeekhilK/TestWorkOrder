@@ -1,0 +1,1275 @@
+Name: AssetCategories
+Type: FolderType
+Children:
+- Name: Fermentation
+  Type: AssetCategory
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1335316
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "23f41ee4-2ed3-49ea-acdb-c129ec0ec6ff"
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Fermentation"
+  - Name: intSysCode
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: -1
+  - Name: intParentID
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1327710
+  - Name: Cfg_enabled
+    Type: BaseDataVariableType
+    DataType: Boolean
+- Name: Filtration
+  Type: AssetCategory
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1335317
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "6f9fbf54-6703-4e47-8ea8-16a7bac6878d"
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Filtration"
+  - Name: intSysCode
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: -1
+  - Name: intParentID
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1327710
+  - Name: Cfg_enabled
+    Type: BaseDataVariableType
+    DataType: Boolean
+- Name: Conditioning
+  Type: AssetCategory
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1335318
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "d8f85f09-4c74-411e-a022-798e3e41d445"
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Conditioning"
+  - Name: intSysCode
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: -1
+  - Name: intParentID
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1327710
+  - Name: Cfg_enabled
+    Type: BaseDataVariableType
+    DataType: Boolean
+- Name: Packaging
+  Type: AssetCategory
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1335319
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "e5205ae0-f517-4794-a06b-208f1238e64f"
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Packaging"
+  - Name: intSysCode
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: -1
+  - Name: intParentID
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1327710
+  - Name: Cfg_enabled
+    Type: BaseDataVariableType
+    DataType: Boolean
+- Name: Raw Materials
+  Type: AssetCategory
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1335312
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "5e3b62a3-e2c7-4e96-9fe2-445da0715733"
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Raw Materials"
+  - Name: intSysCode
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: -1
+  - Name: intParentID
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1327710
+  - Name: Cfg_enabled
+    Type: BaseDataVariableType
+    DataType: Boolean
+- Name: Conveyance
+  Type: AssetCategory
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1335313
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "0dc49c54-79a7-404f-a244-035b259a6fef"
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Conveyance"
+  - Name: intSysCode
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: -1
+  - Name: intParentID
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1327710
+  - Name: Cfg_enabled
+    Type: BaseDataVariableType
+    DataType: Boolean
+- Name: Processing
+  Type: AssetCategory
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1335314
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "70736c49-4b56-426d-b652-f8d9f131fca0"
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Processing"
+  - Name: intSysCode
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: -1
+  - Name: intParentID
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1327710
+  - Name: Cfg_enabled
+    Type: BaseDataVariableType
+    DataType: Boolean
+- Name: Brewhouse
+  Type: AssetCategory
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1335315
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "fda9495c-c444-41f6-af7a-7d5276ce406f"
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Brewhouse"
+  - Name: intSysCode
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: -1
+  - Name: intParentID
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1327710
+  - Name: Cfg_enabled
+    Type: BaseDataVariableType
+    DataType: Boolean
+- Name: Utilities
+  Type: AssetCategory
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1335320
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "f2355fe5-ea27-427e-9a44-a5315de68b35"
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Utilities"
+  - Name: intSysCode
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: -1
+  - Name: intParentID
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1327710
+  - Name: Cfg_enabled
+    Type: BaseDataVariableType
+    DataType: Boolean
+- Name: Assets
+  Type: AssetCategory
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1327708
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "db10f1ee-d84b-4391-b78c-6630428a6864"
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Assets"
+  - Name: intSysCode
+    Type: BaseDataVariableType
+    DataType: Int32
+  - Name: intParentID
+    Type: BaseDataVariableType
+    DataType: Int32
+  - Name: Cfg_enabled
+    Type: BaseDataVariableType
+    DataType: Boolean
+- Name: Locations And Facilities
+  Type: AssetCategory
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1327709
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "6d6db4fe-0e99-4a3e-8b7e-057347a34671"
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Locations And Facilities"
+  - Name: intSysCode
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1
+  - Name: intParentID
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1327708
+  - Name: Cfg_enabled
+    Type: BaseDataVariableType
+    DataType: Boolean
+- Name: Equipment
+  Type: AssetCategory
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1327710
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "a556a70a-8302-46e1-ad60-c58fae9e565f"
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Equipment"
+  - Name: intSysCode
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 2
+  - Name: intParentID
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1327708
+  - Name: Cfg_enabled
+    Type: BaseDataVariableType
+    DataType: Boolean
+- Name: Rotating Spares
+  Type: AssetCategory
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1327711
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "cc0e33d1-8eea-4291-b4c6-28b485a81ea7"
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Rotating Spares"
+  - Name: intSysCode
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 11
+  - Name: intParentID
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1327710
+  - Name: Cfg_enabled
+    Type: BaseDataVariableType
+    DataType: Boolean
+- Name: Fast Back
+  Type: AssetCategory
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1334879
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "9deecd91-e6b0-4f67-8a12-e51795c8eef5"
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Fast Back"
+  - Name: intSysCode
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: -1
+  - Name: intParentID
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1327710
+  - Name: Cfg_enabled
+    Type: BaseDataVariableType
+    DataType: Boolean
+- Name: 'Seals/O-rings'
+  Type: AssetCategory
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1334896
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "7c304f10-d76d-4205-9a57-7bf0aa0a2563"
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Seals/O-rings"
+  - Name: intSysCode
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: -1
+  - Name: intParentID
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1327713
+  - Name: Cfg_enabled
+    Type: BaseDataVariableType
+    DataType: Boolean
+- Name: Transducers
+  Type: AssetCategory
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1334897
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "a1aea063-5643-4ae9-80c6-9374b428a4c7"
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Transducers"
+  - Name: intSysCode
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: -1
+  - Name: intParentID
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1327713
+  - Name: Cfg_enabled
+    Type: BaseDataVariableType
+    DataType: Boolean
+- Name: Plants
+  Type: AssetCategory
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1327716
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "f243562b-c0b1-4785-80b7-1293ed03eb0d"
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Plants"
+  - Name: intSysCode
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: -1
+  - Name: intParentID
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1327709
+  - Name: Cfg_enabled
+    Type: BaseDataVariableType
+    DataType: Boolean
+- Name: Settler
+  Type: AssetCategory
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1334884
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "bb030b6e-8be0-4bdd-ac98-206063bf91b7"
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Settler"
+  - Name: intSysCode
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: -1
+  - Name: intParentID
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1327710
+  - Name: Cfg_enabled
+    Type: BaseDataVariableType
+    DataType: Boolean
+- Name: Region
+  Type: AssetCategory
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1327717
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "9f10b190-7172-4bfa-80ba-a3af43c593a3"
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Region"
+  - Name: intSysCode
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 10
+  - Name: intParentID
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1327708
+  - Name: Cfg_enabled
+    Type: BaseDataVariableType
+    DataType: Boolean
+- Name: Stacking Conveyor
+  Type: AssetCategory
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1334885
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "058a834a-70f8-43e6-8ba8-45f05caef3a4"
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Stacking Conveyor"
+  - Name: intSysCode
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: -1
+  - Name: intParentID
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1327710
+  - Name: Cfg_enabled
+    Type: BaseDataVariableType
+    DataType: Boolean
+- Name: Case Packer
+  Type: AssetCategory
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1334886
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "783b96a7-ba17-4590-8ecc-17efe170df79"
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Case Packer"
+  - Name: intSysCode
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: -1
+  - Name: intParentID
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1327710
+  - Name: Cfg_enabled
+    Type: BaseDataVariableType
+    DataType: Boolean
+- Name: Hopper
+  Type: AssetCategory
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1334887
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "4300e19e-f840-4eec-897a-83738fb15061"
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Hopper"
+  - Name: intSysCode
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: -1
+  - Name: intParentID
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1327710
+  - Name: Cfg_enabled
+    Type: BaseDataVariableType
+    DataType: Boolean
+- Name: Tools
+  Type: AssetCategory
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1327712
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "d5c805d0-ae36-4543-83db-910b42712379"
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Tools"
+  - Name: intSysCode
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 3
+  - Name: intParentID
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1327708
+  - Name: Cfg_enabled
+    Type: BaseDataVariableType
+    DataType: Boolean
+- Name: Scale
+  Type: AssetCategory
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1334880
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "3f5b1178-567f-4cc6-80b8-48d37e613e91"
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Scale"
+  - Name: intSysCode
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: -1
+  - Name: intParentID
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1327710
+  - Name: Cfg_enabled
+    Type: BaseDataVariableType
+    DataType: Boolean
+- Name: Parts And Supplies
+  Type: AssetCategory
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1327713
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "ee44b408-97ff-450d-b96f-361eaa0a77ff"
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Parts And Supplies"
+  - Name: intSysCode
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 4
+  - Name: intParentID
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1327708
+  - Name: Cfg_enabled
+    Type: BaseDataVariableType
+    DataType: Boolean
+- Name: 'Printer '
+  Type: AssetCategory
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1334881
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "836f1b8c-bd76-4ca3-adbd-6bf53110dafe"
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Printer "
+  - Name: intSysCode
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: -1
+  - Name: intParentID
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1327710
+  - Name: Cfg_enabled
+    Type: BaseDataVariableType
+    DataType: Boolean
+- Name: Inventory Storage
+  Type: AssetCategory
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1327714
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "344707a4-1745-4a60-82a8-1ad8c617be67"
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Inventory Storage"
+  - Name: intSysCode
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: -1
+  - Name: intParentID
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1327709
+  - Name: Cfg_enabled
+    Type: BaseDataVariableType
+    DataType: Boolean
+- Name: Bagger
+  Type: AssetCategory
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1334882
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "fc43dfdc-e4a5-44d8-b057-6627f8e89950"
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Bagger"
+  - Name: intSysCode
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: -1
+  - Name: intParentID
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1327710
+  - Name: Cfg_enabled
+    Type: BaseDataVariableType
+    DataType: Boolean
+- Name: Buildings
+  Type: AssetCategory
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1327715
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "cde2f823-682c-4e95-a6dc-98bb51c7b56a"
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Buildings"
+  - Name: intSysCode
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: -1
+  - Name: intParentID
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1327709
+  - Name: Cfg_enabled
+    Type: BaseDataVariableType
+    DataType: Boolean
+- Name: 'X-Ray'
+  Type: AssetCategory
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1334883
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "dc557510-84bf-43b6-b8d5-bc7efef13dc6"
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "X-Ray"
+  - Name: intSysCode
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: -1
+  - Name: intParentID
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1327710
+  - Name: Cfg_enabled
+    Type: BaseDataVariableType
+    DataType: Boolean
+- Name: Freezer
+  Type: AssetCategory
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1334892
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "56437584-fb71-4705-927d-0cb02c06c293"
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Freezer"
+  - Name: intSysCode
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: -1
+  - Name: intParentID
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1327710
+  - Name: Cfg_enabled
+    Type: BaseDataVariableType
+    DataType: Boolean
+- Name: Control
+  Type: AssetCategory
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1334893
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "73fae98d-e692-45f2-9426-5961efea0f58"
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Control"
+  - Name: intSysCode
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: -1
+  - Name: intParentID
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1327710
+  - Name: Cfg_enabled
+    Type: BaseDataVariableType
+    DataType: Boolean
+- Name: Motor
+  Type: AssetCategory
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1334894
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "4b00ad8d-c553-4883-a0ac-1f9c10113751"
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Motor"
+  - Name: intSysCode
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: -1
+  - Name: intParentID
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1327710
+  - Name: Cfg_enabled
+    Type: BaseDataVariableType
+    DataType: Boolean
+- Name: Gearbox
+  Type: AssetCategory
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1334895
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "a0d3c825-5eba-42ff-8edd-d9803565fdbc"
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Gearbox"
+  - Name: intSysCode
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: -1
+  - Name: intParentID
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1327710
+  - Name: Cfg_enabled
+    Type: BaseDataVariableType
+    DataType: Boolean
+- Name: Box Chute
+  Type: AssetCategory
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1334888
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "40f6437c-bde7-4a9a-9c18-2c345467fe6f"
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Box Chute"
+  - Name: intSysCode
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: -1
+  - Name: intParentID
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1327710
+  - Name: Cfg_enabled
+    Type: BaseDataVariableType
+    DataType: Boolean
+- Name: Cart Lift
+  Type: AssetCategory
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1334889
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "e618cef1-e5b5-4eab-aff1-186dcb8aa98e"
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Cart Lift"
+  - Name: intSysCode
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: -1
+  - Name: intParentID
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1327710
+  - Name: Cfg_enabled
+    Type: BaseDataVariableType
+    DataType: Boolean
+- Name: Conveyor
+  Type: AssetCategory
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1334890
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "71e68692-5ece-43db-9b35-3a80a5f49c81"
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Conveyor"
+  - Name: intSysCode
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: -1
+  - Name: intParentID
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1327710
+  - Name: Cfg_enabled
+    Type: BaseDataVariableType
+    DataType: Boolean
+- Name: Metal Detector
+  Type: AssetCategory
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1334891
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "59bd5f12-20f8-4e24-be5e-2a2c56ebfa96"
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Metal Detector"
+  - Name: intSysCode
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: -1
+  - Name: intParentID
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1327710
+  - Name: Cfg_enabled
+    Type: BaseDataVariableType
+    DataType: Boolean
+- Name: Dust Collector
+  Type: AssetCategory
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1344476
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "77bcf946-834c-4f53-a78e-2a6373943eb9"
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Dust Collector"
+  - Name: intSysCode
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: -1
+  - Name: intParentID
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1327710
+  - Name: Cfg_enabled
+    Type: BaseDataVariableType
+    DataType: Boolean
+- Name: Dosing Unit
+  Type: AssetCategory
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1344477
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "580798c4-cc0b-4390-8094-cd157a9f86db"
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Dosing Unit"
+  - Name: intSysCode
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: -1
+  - Name: intParentID
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1327710
+  - Name: Cfg_enabled
+    Type: BaseDataVariableType
+    DataType: Boolean
+- Name: Mixer
+  Type: AssetCategory
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1344478
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "9e65c8e1-41e4-4156-ba57-cce22e97fc46"
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Mixer"
+  - Name: intSysCode
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: -1
+  - Name: intParentID
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1327710
+  - Name: Cfg_enabled
+    Type: BaseDataVariableType
+    DataType: Boolean
+- Name: Shaft
+  Type: AssetCategory
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1344479
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "769a635a-a8b4-4465-a211-4328f2285d5d"
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Shaft"
+  - Name: intSysCode
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: -1
+  - Name: intParentID
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1327710
+  - Name: Cfg_enabled
+    Type: BaseDataVariableType
+    DataType: Boolean
+- Name: Silo
+  Type: AssetCategory
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1344475
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "26d15c95-bcc6-4d20-9660-c7a8564352d3"
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Silo"
+  - Name: intSysCode
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: -1
+  - Name: intParentID
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1327710
+  - Name: Cfg_enabled
+    Type: BaseDataVariableType
+    DataType: Boolean
+- Name: Fan
+  Type: AssetCategory
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1344484
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "9fb837f1-4b73-466f-9056-245e995c4ff7"
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Fan"
+  - Name: intSysCode
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: -1
+  - Name: intParentID
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1327710
+  - Name: Cfg_enabled
+    Type: BaseDataVariableType
+    DataType: Boolean
+- Name: Drive
+  Type: AssetCategory
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1344485
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "0936e8d4-97b0-44c4-9af0-a9dbc5fc727b"
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Drive"
+  - Name: intSysCode
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: -1
+  - Name: intParentID
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1327710
+  - Name: Cfg_enabled
+    Type: BaseDataVariableType
+    DataType: Boolean
+- Name: Flow Meter
+  Type: AssetCategory
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1344480
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "3e538965-96c6-426f-bb45-3e27f41ee086"
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Flow Meter"
+  - Name: intSysCode
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: -1
+  - Name: intParentID
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1327710
+  - Name: Cfg_enabled
+    Type: BaseDataVariableType
+    DataType: Boolean
+- Name: Blade
+  Type: AssetCategory
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1344481
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "d2645d20-3919-47b7-81eb-19240dd0238a"
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Blade"
+  - Name: intSysCode
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: -1
+  - Name: intParentID
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1327710
+  - Name: Cfg_enabled
+    Type: BaseDataVariableType
+    DataType: Boolean
+- Name: Temperature Sensor
+  Type: AssetCategory
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1344482
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "fc4c9ab6-0c75-44da-aeed-2588568097c2"
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Temperature Sensor"
+  - Name: intSysCode
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: -1
+  - Name: intParentID
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1327710
+  - Name: Cfg_enabled
+    Type: BaseDataVariableType
+    DataType: Boolean
+- Name: Controller
+  Type: AssetCategory
+  Children:
+  - Name: id
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1344483
+  - Name: strUuid
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "5a2da080-f341-49d6-843a-437fcb1e40e6"
+  - Name: strName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Controller"
+  - Name: intSysCode
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: -1
+  - Name: intParentID
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1327710
+  - Name: Cfg_enabled
+    Type: BaseDataVariableType
+    DataType: Boolean

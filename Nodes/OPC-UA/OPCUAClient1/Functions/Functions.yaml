@@ -1,0 +1,511 @@
+Name: ns=23;Functions
+Id: ns=23;s=Simulation Examples.Functions
+Type: FolderType
+DisplayName: {"LocaleId":"en","Text":"Functions"}
+Description: {"LocaleId":"en","Text":""}
+ReferenceType: Organizes
+Children:
+- Name: ns=23;Fault
+  Id: ns=23;s=Simulation Examples.Functions.Fault
+  Type: BaseVariableType
+  DataType: Boolean
+  DisplayName: {"LocaleId":"en","Text":"Fault"}
+  Description: {"LocaleId":"en","Text":""}
+  Children:
+  - Name: ns=23;_Address
+    Id: ns=23;s=Simulation Examples.Functions.Fault._Address
+    Type: BaseVariableType
+    DataType: String
+    DisplayName: {"LocaleId":"en","Text":"_Address"}
+    Description: {"LocaleId":"en","Text":""}
+    Value: "B0000"
+  - Name: ns=23;_ClientAccess
+    Id: ns=23;s=Simulation Examples.Functions.Fault._ClientAccess
+    Type: BaseVariableType
+    DataType: String
+    DisplayName: {"LocaleId":"en","Text":"_ClientAccess"}
+    Description: {"LocaleId":"en","Text":""}
+    Value: "Read/Write"
+  - Name: ns=23;_Description
+    Id: ns=23;s=Simulation Examples.Functions.Fault._Description
+    Type: BaseVariableType
+    DataType: String
+    DisplayName: {"LocaleId":"en","Text":"_Description"}
+    Description: {"LocaleId":"en","Text":""}
+    Value: "Sequential Boolean values that change every 200 ms"
+  - Name: ns=23;_Name
+    Id: ns=23;s=Simulation Examples.Functions.Fault._Name
+    Type: BaseVariableType
+    DataType: String
+    DisplayName: {"LocaleId":"en","Text":"_Name"}
+    Description: {"LocaleId":"en","Text":""}
+    Value: "Fault"
+  - Name: ns=23;_NegateValue
+    Id: ns=23;s=Simulation Examples.Functions.Fault._NegateValue
+    Type: BaseVariableType
+    DataType: Boolean
+    DisplayName: {"LocaleId":"en","Text":"_NegateValue"}
+    Description: {"LocaleId":"en","Text":""}
+  - Name: ns=23;_RawDataType
+    Id: ns=23;s=Simulation Examples.Functions.Fault._RawDataType
+    Type: BaseVariableType
+    DataType: String
+    DisplayName: {"LocaleId":"en","Text":"_RawDataType"}
+    Description: {"LocaleId":"en","Text":""}
+    Value: "Boolean"
+  - Name: ns=23;_ScalingClampHigh
+    Id: ns=23;s=Simulation Examples.Functions.Fault._ScalingClampHigh
+    Type: BaseVariableType
+    DataType: Boolean
+    DisplayName: {"LocaleId":"en","Text":"_ScalingClampHigh"}
+    Description: {"LocaleId":"en","Text":""}
+  - Name: ns=23;_ScalingClampLow
+    Id: ns=23;s=Simulation Examples.Functions.Fault._ScalingClampLow
+    Type: BaseVariableType
+    DataType: Boolean
+    DisplayName: {"LocaleId":"en","Text":"_ScalingClampLow"}
+    Description: {"LocaleId":"en","Text":""}
+  - Name: ns=23;_ScalingRawHigh
+    Id: ns=23;s=Simulation Examples.Functions.Fault._ScalingRawHigh
+    Type: BaseVariableType
+    DataType: Double
+    DisplayName: {"LocaleId":"en","Text":"_ScalingRawHigh"}
+    Description: {"LocaleId":"en","Text":""}
+    Value: 1000.0
+  - Name: ns=23;_ScalingRawLow
+    Id: ns=23;s=Simulation Examples.Functions.Fault._ScalingRawLow
+    Type: BaseVariableType
+    DataType: Double
+    DisplayName: {"LocaleId":"en","Text":"_ScalingRawLow"}
+    Description: {"LocaleId":"en","Text":""}
+  - Name: ns=23;_ScalingScaledDataType
+    Id: ns=23;s=Simulation Examples.Functions.Fault._ScalingScaledDataType
+    Type: BaseVariableType
+    DataType: String
+    DisplayName: {"LocaleId":"en","Text":"_ScalingScaledDataType"}
+    Description: {"LocaleId":"en","Text":""}
+    Value: "Double"
+  - Name: ns=23;_ScalingScaledHigh
+    Id: ns=23;s=Simulation Examples.Functions.Fault._ScalingScaledHigh
+    Type: BaseVariableType
+    DataType: Double
+    DisplayName: {"LocaleId":"en","Text":"_ScalingScaledHigh"}
+    Description: {"LocaleId":"en","Text":""}
+    Value: 1000.0
+  - Name: ns=23;_ScalingScaledLow
+    Id: ns=23;s=Simulation Examples.Functions.Fault._ScalingScaledLow
+    Type: BaseVariableType
+    DataType: Double
+    DisplayName: {"LocaleId":"en","Text":"_ScalingScaledLow"}
+    Description: {"LocaleId":"en","Text":""}
+  - Name: ns=23;_ScalingType
+    Id: ns=23;s=Simulation Examples.Functions.Fault._ScalingType
+    Type: BaseVariableType
+    DataType: String
+    DisplayName: {"LocaleId":"en","Text":"_ScalingType"}
+    Description: {"LocaleId":"en","Text":""}
+    Value: "None"
+  - Name: ns=23;_ScalingUnits
+    Id: ns=23;s=Simulation Examples.Functions.Fault._ScalingUnits
+    Type: BaseVariableType
+    DataType: String
+    DisplayName: {"LocaleId":"en","Text":"_ScalingUnits"}
+    Description: {"LocaleId":"en","Text":""}
+- Name: ns=23;FaultCode
+  Id: ns=23;s=Simulation Examples.Functions.FaultCode
+  Type: BaseVariableType
+  DataType: Double
+  DisplayName: {"LocaleId":"en","Text":"FaultCode"}
+  Description: {"LocaleId":"en","Text":""}
+  Value: 200222444.0
+  Children:
+  - Name: ns=23;_Address
+    Id: ns=23;s=Simulation Examples.Functions.FaultCode._Address
+    Type: BaseVariableType
+    DataType: String
+    DisplayName: {"LocaleId":"en","Text":"_Address"}
+    Description: {"LocaleId":"en","Text":""}
+    Value: "K0005"
+  - Name: ns=23;_ClientAccess
+    Id: ns=23;s=Simulation Examples.Functions.FaultCode._ClientAccess
+    Type: BaseVariableType
+    DataType: String
+    DisplayName: {"LocaleId":"en","Text":"_ClientAccess"}
+    Description: {"LocaleId":"en","Text":""}
+    Value: "Read/Write"
+  - Name: ns=23;_Description
+    Id: ns=23;s=Simulation Examples.Functions.FaultCode._Description
+    Type: BaseVariableType
+    DataType: String
+    DisplayName: {"LocaleId":"en","Text":"_Description"}
+    Description: {"LocaleId":"en","Text":""}
+  - Name: ns=23;_Name
+    Id: ns=23;s=Simulation Examples.Functions.FaultCode._Name
+    Type: BaseVariableType
+    DataType: String
+    DisplayName: {"LocaleId":"en","Text":"_Name"}
+    Description: {"LocaleId":"en","Text":""}
+    Value: "FaultCode"
+  - Name: ns=23;_NegateValue
+    Id: ns=23;s=Simulation Examples.Functions.FaultCode._NegateValue
+    Type: BaseVariableType
+    DataType: Boolean
+    DisplayName: {"LocaleId":"en","Text":"_NegateValue"}
+    Description: {"LocaleId":"en","Text":""}
+  - Name: ns=23;_RawDataType
+    Id: ns=23;s=Simulation Examples.Functions.FaultCode._RawDataType
+    Type: BaseVariableType
+    DataType: String
+    DisplayName: {"LocaleId":"en","Text":"_RawDataType"}
+    Description: {"LocaleId":"en","Text":""}
+    Value: "Double"
+  - Name: ns=23;_ScalingClampHigh
+    Id: ns=23;s=Simulation Examples.Functions.FaultCode._ScalingClampHigh
+    Type: BaseVariableType
+    DataType: Boolean
+    DisplayName: {"LocaleId":"en","Text":"_ScalingClampHigh"}
+    Description: {"LocaleId":"en","Text":""}
+  - Name: ns=23;_ScalingClampLow
+    Id: ns=23;s=Simulation Examples.Functions.FaultCode._ScalingClampLow
+    Type: BaseVariableType
+    DataType: Boolean
+    DisplayName: {"LocaleId":"en","Text":"_ScalingClampLow"}
+    Description: {"LocaleId":"en","Text":""}
+  - Name: ns=23;_ScalingRawHigh
+    Id: ns=23;s=Simulation Examples.Functions.FaultCode._ScalingRawHigh
+    Type: BaseVariableType
+    DataType: Double
+    DisplayName: {"LocaleId":"en","Text":"_ScalingRawHigh"}
+    Description: {"LocaleId":"en","Text":""}
+    Value: 1000.0
+  - Name: ns=23;_ScalingRawLow
+    Id: ns=23;s=Simulation Examples.Functions.FaultCode._ScalingRawLow
+    Type: BaseVariableType
+    DataType: Double
+    DisplayName: {"LocaleId":"en","Text":"_ScalingRawLow"}
+    Description: {"LocaleId":"en","Text":""}
+  - Name: ns=23;_ScalingScaledDataType
+    Id: ns=23;s=Simulation Examples.Functions.FaultCode._ScalingScaledDataType
+    Type: BaseVariableType
+    DataType: String
+    DisplayName: {"LocaleId":"en","Text":"_ScalingScaledDataType"}
+    Description: {"LocaleId":"en","Text":""}
+    Value: "Double"
+  - Name: ns=23;_ScalingScaledHigh
+    Id: ns=23;s=Simulation Examples.Functions.FaultCode._ScalingScaledHigh
+    Type: BaseVariableType
+    DataType: Double
+    DisplayName: {"LocaleId":"en","Text":"_ScalingScaledHigh"}
+    Description: {"LocaleId":"en","Text":""}
+    Value: 1000.0
+  - Name: ns=23;_ScalingScaledLow
+    Id: ns=23;s=Simulation Examples.Functions.FaultCode._ScalingScaledLow
+    Type: BaseVariableType
+    DataType: Double
+    DisplayName: {"LocaleId":"en","Text":"_ScalingScaledLow"}
+    Description: {"LocaleId":"en","Text":""}
+  - Name: ns=23;_ScalingType
+    Id: ns=23;s=Simulation Examples.Functions.FaultCode._ScalingType
+    Type: BaseVariableType
+    DataType: String
+    DisplayName: {"LocaleId":"en","Text":"_ScalingType"}
+    Description: {"LocaleId":"en","Text":""}
+    Value: "None"
+  - Name: ns=23;_ScalingUnits
+    Id: ns=23;s=Simulation Examples.Functions.FaultCode._ScalingUnits
+    Type: BaseVariableType
+    DataType: String
+    DisplayName: {"LocaleId":"en","Text":"_ScalingUnits"}
+    Description: {"LocaleId":"en","Text":""}
+- Name: ns=23;TankDecrement
+  Id: ns=23;s=Simulation Examples.Functions.TankDecrement
+  Type: BaseVariableType
+  DataType: Int32
+  DisplayName: {"LocaleId":"en","Text":"TankDecrement"}
+  Description: {"LocaleId":"en","Text":""}
+  Value: 23
+  Children:
+  - Name: ns=23;_Address
+    Id: ns=23;s=Simulation Examples.Functions.TankDecrement._Address
+    Type: BaseVariableType
+    DataType: String
+    DisplayName: {"LocaleId":"en","Text":"_Address"}
+    Description: {"LocaleId":"en","Text":""}
+    Value: "RAMP (1000, 0, 40, -1)"
+  - Name: ns=23;_ClientAccess
+    Id: ns=23;s=Simulation Examples.Functions.TankDecrement._ClientAccess
+    Type: BaseVariableType
+    DataType: String
+    DisplayName: {"LocaleId":"en","Text":"_ClientAccess"}
+    Description: {"LocaleId":"en","Text":""}
+    Value: "Read Only"
+  - Name: ns=23;_Description
+    Id: ns=23;s=Simulation Examples.Functions.TankDecrement._Description
+    Type: BaseVariableType
+    DataType: String
+    DisplayName: {"LocaleId":"en","Text":"_Description"}
+    Description: {"LocaleId":"en","Text":""}
+    Value: "Value decrements by 5 from 1000 to -1000 every 2000  ms"
+  - Name: ns=23;_Name
+    Id: ns=23;s=Simulation Examples.Functions.TankDecrement._Name
+    Type: BaseVariableType
+    DataType: String
+    DisplayName: {"LocaleId":"en","Text":"_Name"}
+    Description: {"LocaleId":"en","Text":""}
+    Value: "TankDecrement"
+  - Name: ns=23;_NegateValue
+    Id: ns=23;s=Simulation Examples.Functions.TankDecrement._NegateValue
+    Type: BaseVariableType
+    DataType: Boolean
+    DisplayName: {"LocaleId":"en","Text":"_NegateValue"}
+    Description: {"LocaleId":"en","Text":""}
+  - Name: ns=23;_RawDataType
+    Id: ns=23;s=Simulation Examples.Functions.TankDecrement._RawDataType
+    Type: BaseVariableType
+    DataType: String
+    DisplayName: {"LocaleId":"en","Text":"_RawDataType"}
+    Description: {"LocaleId":"en","Text":""}
+    Value: "Long"
+  - Name: ns=23;_ScalingClampHigh
+    Id: ns=23;s=Simulation Examples.Functions.TankDecrement._ScalingClampHigh
+    Type: BaseVariableType
+    DataType: Boolean
+    DisplayName: {"LocaleId":"en","Text":"_ScalingClampHigh"}
+    Description: {"LocaleId":"en","Text":""}
+  - Name: ns=23;_ScalingClampLow
+    Id: ns=23;s=Simulation Examples.Functions.TankDecrement._ScalingClampLow
+    Type: BaseVariableType
+    DataType: Boolean
+    DisplayName: {"LocaleId":"en","Text":"_ScalingClampLow"}
+    Description: {"LocaleId":"en","Text":""}
+  - Name: ns=23;_ScalingRawHigh
+    Id: ns=23;s=Simulation Examples.Functions.TankDecrement._ScalingRawHigh
+    Type: BaseVariableType
+    DataType: Double
+    DisplayName: {"LocaleId":"en","Text":"_ScalingRawHigh"}
+    Description: {"LocaleId":"en","Text":""}
+    Value: 1000.0
+  - Name: ns=23;_ScalingRawLow
+    Id: ns=23;s=Simulation Examples.Functions.TankDecrement._ScalingRawLow
+    Type: BaseVariableType
+    DataType: Double
+    DisplayName: {"LocaleId":"en","Text":"_ScalingRawLow"}
+    Description: {"LocaleId":"en","Text":""}
+  - Name: ns=23;_ScalingScaledDataType
+    Id: ns=23;s=Simulation Examples.Functions.TankDecrement._ScalingScaledDataType
+    Type: BaseVariableType
+    DataType: String
+    DisplayName: {"LocaleId":"en","Text":"_ScalingScaledDataType"}
+    Description: {"LocaleId":"en","Text":""}
+    Value: "Double"
+  - Name: ns=23;_ScalingScaledHigh
+    Id: ns=23;s=Simulation Examples.Functions.TankDecrement._ScalingScaledHigh
+    Type: BaseVariableType
+    DataType: Double
+    DisplayName: {"LocaleId":"en","Text":"_ScalingScaledHigh"}
+    Description: {"LocaleId":"en","Text":""}
+    Value: 1000.0
+  - Name: ns=23;_ScalingScaledLow
+    Id: ns=23;s=Simulation Examples.Functions.TankDecrement._ScalingScaledLow
+    Type: BaseVariableType
+    DataType: Double
+    DisplayName: {"LocaleId":"en","Text":"_ScalingScaledLow"}
+    Description: {"LocaleId":"en","Text":""}
+  - Name: ns=23;_ScalingType
+    Id: ns=23;s=Simulation Examples.Functions.TankDecrement._ScalingType
+    Type: BaseVariableType
+    DataType: String
+    DisplayName: {"LocaleId":"en","Text":"_ScalingType"}
+    Description: {"LocaleId":"en","Text":""}
+    Value: "None"
+  - Name: ns=23;_ScalingUnits
+    Id: ns=23;s=Simulation Examples.Functions.TankDecrement._ScalingUnits
+    Type: BaseVariableType
+    DataType: String
+    DisplayName: {"LocaleId":"en","Text":"_ScalingUnits"}
+    Description: {"LocaleId":"en","Text":""}
+- Name: ns=23;TankIncrement
+  Id: ns=23;s=Simulation Examples.Functions.TankIncrement
+  Type: BaseVariableType
+  DataType: UInt16
+  DisplayName: {"LocaleId":"en","Text":"TankIncrement"}
+  Description: {"LocaleId":"en","Text":""}
+  Value: 9
+  Children:
+  - Name: ns=23;_Address
+    Id: ns=23;s=Simulation Examples.Functions.TankIncrement._Address
+    Type: BaseVariableType
+    DataType: String
+    DisplayName: {"LocaleId":"en","Text":"_Address"}
+    Description: {"LocaleId":"en","Text":""}
+    Value: "RAMP (1000, 0, 40, 1)"
+  - Name: ns=23;_ClientAccess
+    Id: ns=23;s=Simulation Examples.Functions.TankIncrement._ClientAccess
+    Type: BaseVariableType
+    DataType: String
+    DisplayName: {"LocaleId":"en","Text":"_ClientAccess"}
+    Description: {"LocaleId":"en","Text":""}
+    Value: "Read Only"
+  - Name: ns=23;_Description
+    Id: ns=23;s=Simulation Examples.Functions.TankIncrement._Description
+    Type: BaseVariableType
+    DataType: String
+    DisplayName: {"LocaleId":"en","Text":"_Description"}
+    Description: {"LocaleId":"en","Text":""}
+    Value: "Value increments by 1 from 0 to 40every 250  ms"
+  - Name: ns=23;_Name
+    Id: ns=23;s=Simulation Examples.Functions.TankIncrement._Name
+    Type: BaseVariableType
+    DataType: String
+    DisplayName: {"LocaleId":"en","Text":"_Name"}
+    Description: {"LocaleId":"en","Text":""}
+    Value: "TankIncrement"
+  - Name: ns=23;_NegateValue
+    Id: ns=23;s=Simulation Examples.Functions.TankIncrement._NegateValue
+    Type: BaseVariableType
+    DataType: Boolean
+    DisplayName: {"LocaleId":"en","Text":"_NegateValue"}
+    Description: {"LocaleId":"en","Text":""}
+  - Name: ns=23;_RawDataType
+    Id: ns=23;s=Simulation Examples.Functions.TankIncrement._RawDataType
+    Type: BaseVariableType
+    DataType: String
+    DisplayName: {"LocaleId":"en","Text":"_RawDataType"}
+    Description: {"LocaleId":"en","Text":""}
+    Value: "Word"
+  - Name: ns=23;_ScalingClampHigh
+    Id: ns=23;s=Simulation Examples.Functions.TankIncrement._ScalingClampHigh
+    Type: BaseVariableType
+    DataType: Boolean
+    DisplayName: {"LocaleId":"en","Text":"_ScalingClampHigh"}
+    Description: {"LocaleId":"en","Text":""}
+  - Name: ns=23;_ScalingClampLow
+    Id: ns=23;s=Simulation Examples.Functions.TankIncrement._ScalingClampLow
+    Type: BaseVariableType
+    DataType: Boolean
+    DisplayName: {"LocaleId":"en","Text":"_ScalingClampLow"}
+    Description: {"LocaleId":"en","Text":""}
+  - Name: ns=23;_ScalingRawHigh
+    Id: ns=23;s=Simulation Examples.Functions.TankIncrement._ScalingRawHigh
+    Type: BaseVariableType
+    DataType: Double
+    DisplayName: {"LocaleId":"en","Text":"_ScalingRawHigh"}
+    Description: {"LocaleId":"en","Text":""}
+    Value: 1000.0
+  - Name: ns=23;_ScalingRawLow
+    Id: ns=23;s=Simulation Examples.Functions.TankIncrement._ScalingRawLow
+    Type: BaseVariableType
+    DataType: Double
+    DisplayName: {"LocaleId":"en","Text":"_ScalingRawLow"}
+    Description: {"LocaleId":"en","Text":""}
+  - Name: ns=23;_ScalingScaledDataType
+    Id: ns=23;s=Simulation Examples.Functions.TankIncrement._ScalingScaledDataType
+    Type: BaseVariableType
+    DataType: String
+    DisplayName: {"LocaleId":"en","Text":"_ScalingScaledDataType"}
+    Description: {"LocaleId":"en","Text":""}
+    Value: "Double"
+  - Name: ns=23;_ScalingScaledHigh
+    Id: ns=23;s=Simulation Examples.Functions.TankIncrement._ScalingScaledHigh
+    Type: BaseVariableType
+    DataType: Double
+    DisplayName: {"LocaleId":"en","Text":"_ScalingScaledHigh"}
+    Description: {"LocaleId":"en","Text":""}
+    Value: 1000.0
+  - Name: ns=23;_ScalingScaledLow
+    Id: ns=23;s=Simulation Examples.Functions.TankIncrement._ScalingScaledLow
+    Type: BaseVariableType
+    DataType: Double
+    DisplayName: {"LocaleId":"en","Text":"_ScalingScaledLow"}
+    Description: {"LocaleId":"en","Text":""}
+  - Name: ns=23;_ScalingType
+    Id: ns=23;s=Simulation Examples.Functions.TankIncrement._ScalingType
+    Type: BaseVariableType
+    DataType: String
+    DisplayName: {"LocaleId":"en","Text":"_ScalingType"}
+    Description: {"LocaleId":"en","Text":""}
+    Value: "None"
+  - Name: ns=23;_ScalingUnits
+    Id: ns=23;s=Simulation Examples.Functions.TankIncrement._ScalingUnits
+    Type: BaseVariableType
+    DataType: String
+    DisplayName: {"LocaleId":"en","Text":"_ScalingUnits"}
+    Description: {"LocaleId":"en","Text":""}
+- Name: ns=23;FaultChanged
+  Id: ns=23;g=897a456fe3c2787dcada50ffa069a4c8
+  Type: VariableChangedEventDispatcher
+  Children:
+  - Name: VariableNodePath
+    Id: ns=23;g=273abf4be9e396a98ae0dcd091812e64
+    Type: BaseVariableType
+    DataType: NodePath
+    Value: "../Fault"
+- Name: ns=23;FaultTransitioned
+  Id: ns=23;g=e0598c4b9546c2600e5148b94cb6b5f6
+  Type: VariableTransitionEventDispatcher
+  Children:
+  - Name: Value
+    Id: ns=23;g=d9b34c54e62907f8138219695605117e
+    Type: BaseVariableType
+    DataType: Double
+    Value: 1.0
+  - Name: Transition
+    Id: ns=23;g=9e95f529dacfb2842c0c65158e678c43
+    Type: BaseVariableType
+    DataType: VariableTransition
+  - Name: VariableNodePath
+    Id: ns=23;g=22393ad328080528c87bbfb9b631c829
+    Type: BaseVariableType
+    DataType: NodePath
+    Value: "../Fault"
+- Name: ns=23;FaultCodeTransitioned
+  Id: ns=23;g=2565bd5cafc157831a805d037a01d0e4
+  Type: VariableTransitionEventDispatcher
+  Children:
+  - Name: Value
+    Id: ns=23;g=056426f4cf24125fbf1f809f7bcc465b
+    Type: BaseVariableType
+    DataType: Double
+    Value: 55.0
+  - Name: Transition
+    Id: ns=23;g=820e3ee7773789c4e518dfe627657d56
+    Type: BaseVariableType
+    DataType: VariableTransition
+    Value: 2
+  - Name: VariableNodePath
+    Id: ns=23;g=d07a9f11e5f0e6a530dc39054cee28d0
+    Type: BaseVariableType
+    DataType: NodePath
+    Value: "../FaultCode"
+- Name: ns=23;FaultCodeChanged
+  Id: ns=23;g=5e975b3452ac49a2711db1507ea66786
+  Type: VariableChangedEventDispatcher
+  Children:
+  - Name: VariableNodePath
+    Id: ns=23;g=8719eca6cedf3c80abeb9ca7681dea90
+    Type: BaseVariableType
+    DataType: NodePath
+    Value: "../FaultCode"
+- Name: ns=23;FaultCodeRangeTransitioned
+  Id: ns=23;g=d570798f0f2ee446273bcbf746975805
+  Type: VariableRangeTransitionEventDispatcher
+  Children:
+  - Name: From
+    Id: ns=23;g=d3caabe7eafa25203b961aec4ff50978
+    Type: BaseVariableType
+    DataType: Double
+    Value: 500.0
+  - Name: To
+    Id: ns=23;g=0a27f71b0fcf0040a4715c79de4e4fef
+    Type: BaseVariableType
+    DataType: Double
+    Value: 600.0
+  - Name: Transition
+    Id: ns=23;g=f01006841797066bb6d0cb9aa3030606
+    Type: BaseVariableType
+    DataType: VariableRangeTransition
+  - Name: VariableNodePath
+    Id: ns=23;g=8c73eab38b8a4edfab33b4ff85ca4c52
+    Type: BaseVariableType
+    DataType: NodePath
+    Value: "../FaultCode"
